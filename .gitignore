@@ -1,0 +1,29 @@
+# Unity-generated folders — Unity recreates these locally.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# IDE and operating-system files
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userprefs
+*.sln.docstates
+.DS_Store
+Thumbs.db
+
+# Unity/Mono crash and debug output
+sysinfo.txt
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.csproj
+*.sln
